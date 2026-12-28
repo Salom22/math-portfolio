@@ -1,0 +1,7 @@
+'Portfolio.cubic_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Portfolio.unit_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Portfolio.rectangle_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Portfolio.identity_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Portfolio.riemann_of_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Portfolio.continuous_riemann' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Portfolio.darboux_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
